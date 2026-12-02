@@ -1,0 +1,2 @@
+-keep class com.aarush.monoalarm.data.** { *; }
+-dontwarn androidx.room.**

@@ -1,0 +1,3 @@
+<resources>
+    <style name="Theme.MonoAlarm" parent="android:Theme.Material.NoActionBar" />
+</resources>
