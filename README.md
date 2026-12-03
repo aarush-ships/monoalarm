@@ -11,9 +11,15 @@
 
 <p align="center">
   <a href="https://github.com/aarush-ships/monoalarm/actions/workflows/android-build.yml"><img src="https://github.com/aarush-ships/monoalarm/workflows/Android%20CI%20Build/badge.svg" alt="Android CI Build"></a>
+  <a href="https://github.com/aarush-ships/monoalarm/releases/latest"><img src="https://img.shields.io/github/v/release/aarush-ships/monoalarm?style=flat&color=000000&logo=github&label=Release" alt="Latest Release"></a>
   <img src="https://img.shields.io/badge/Platform-Android%208.0%2B-000000?style=flat&logo=android&logoColor=white" alt="Platform">
-  <img src="https://img.shields.io/badge/Version-1.0.0-000000?style=flat" alt="Version">
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-000000?style=flat" alt="License"></a>
+</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/Kotlin-2.0-000000?style=flat&logo=kotlin&logoColor=white" alt="Kotlin">
+  <img src="https://img.shields.io/badge/UI-Jetpack%20Compose-000000?style=flat&logo=jetpackcompose&logoColor=white" alt="Jetpack Compose">
+  <img src="https://img.shields.io/badge/Privacy-100%25%20Offline-000000?style=flat" alt="100% Offline">
+  <img src="https://img.shields.io/badge/Tracking-Zero-000000?style=flat" alt="Zero Tracking">
 </p>
 
 <p align="center">
