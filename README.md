@@ -10,10 +10,10 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/aarush-ships/monoalarm/actions/workflows/android-build.yml"><img src="https://img.shields.io/github/actions/workflow/status/aarush-ships/monoalarm/android-build.yml?branch=main&logo=githubactions&logoColor=white&label=CI&color=blue" alt="CI Status"></a>
-  <a href="https://github.com/aarush-ships/monoalarm/releases/latest"><img src="https://img.shields.io/github/v/release/aarush-ships/monoalarm?logo=github&color=blue&label=Release" alt="Latest Release"></a>
-  <img src="https://img.shields.io/badge/Platform-Android%208.0%2B-blue?logo=android&logoColor=white" alt="Platform">
-  <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-blue" alt="License"></a>
+  <a href="https://github.com/aarush-ships/monoalarm/actions/workflows/android-build.yml"><img src="https://img.shields.io/github/actions/workflow/status/aarush-ships/monoalarm/android-build.yml?branch=main&label=build&color=1D4ED8&style=flat-square" alt="CI Status"></a>
+  <a href="https://github.com/aarush-ships/monoalarm/releases/latest"><img src="https://img.shields.io/github/v/release/aarush-ships/monoalarm?color=1D4ED8&style=flat-square&label=release" alt="Latest Release"></a>
+  <img src="https://img.shields.io/badge/android-8.0%2B-1D4ED8?style=flat-square" alt="Platform">
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-1D4ED8?style=flat-square" alt="License"></a>
 </p>
 
 <p align="center">
