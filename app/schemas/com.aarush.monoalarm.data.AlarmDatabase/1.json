@@ -1,0 +1,222 @@
+{
+  "formatVersion": 1,
+  "database": {
+    "version": 1,
+    "identityHash": "a458071130487589d328666d6c8904d6",
+    "entities": [
+      {
+        "tableName": "alarms",
+        "createSql": "CREATE TABLE IF NOT EXISTS `${TABLE_NAME}` (`id` INTEGER PRIMARY KEY AUTOINCREMENT NOT NULL, `label` TEXT NOT NULL, `hour` INTEGER NOT NULL, `minute` INTEGER NOT NULL, `repeatDaysBitmask` INTEGER NOT NULL, `enabled` INTEGER NOT NULL, `nextTriggerEpochMs` INTEGER NOT NULL, `soundSource` TEXT NOT NULL, `soundUri` TEXT NOT NULL, `cachedLocalPath` TEXT, `soundTitle` TEXT NOT NULL, `loopCount` INTEGER NOT NULL, `ringDurationSec` INTEGER NOT NULL, `loopGapSec` INTEGER NOT NULL, `crescendoSec` INTEGER NOT NULL, `maxVolumePercent` INTEGER NOT NULL, `autoSilenceMin` INTEGER NOT NULL, `vibrateEnabled` INTEGER NOT NULL, `vibrationPattern` TEXT NOT NULL, `holdToDismiss` INTEGER NOT NULL, `snoozeDurationMin` INTEGER NOT NULL, `maxSnoozeCount` INTEGER NOT NULL, `snoozeShrinkStepMin` INTEGER NOT NULL, `minSnoozeDurationMin` INTEGER NOT NULL, `ttsTriggerMode` TEXT NOT NULL, `ttsAnnounceTime` INTEGER NOT NULL, `ttsReadLabel` INTEGER NOT NULL, `ttsMentionSnoozesLeft` INTEGER NOT NULL, `ttsCustomNote` TEXT NOT NULL, `ttsPitch` REAL NOT NULL, `ttsSpeechRate` REAL NOT NULL, `ttsDuckVolumePercent` INTEGER NOT NULL, `activeSnoozeCount` INTEGER NOT NULL)",
+        "fields": [
+          {
+            "fieldPath": "id",
+            "columnName": "id",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "label",
+            "columnName": "label",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "hour",
+            "columnName": "hour",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "minute",
+            "columnName": "minute",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "repeatDaysBitmask",
+            "columnName": "repeatDaysBitmask",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "enabled",
+            "columnName": "enabled",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "nextTriggerEpochMs",
+            "columnName": "nextTriggerEpochMs",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "soundSource",
+            "columnName": "soundSource",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "soundUri",
+            "columnName": "soundUri",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "cachedLocalPath",
+            "columnName": "cachedLocalPath",
+            "affinity": "TEXT"
+          },
+          {
+            "fieldPath": "soundTitle",
+            "columnName": "soundTitle",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "loopCount",
+            "columnName": "loopCount",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "ringDurationSec",
+            "columnName": "ringDurationSec",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "loopGapSec",
+            "columnName": "loopGapSec",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "crescendoSec",
+            "columnName": "crescendoSec",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "maxVolumePercent",
+            "columnName": "maxVolumePercent",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "autoSilenceMin",
+            "columnName": "autoSilenceMin",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "vibrateEnabled",
+            "columnName": "vibrateEnabled",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "vibrationPattern",
+            "columnName": "vibrationPattern",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "holdToDismiss",
+            "columnName": "holdToDismiss",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "snoozeDurationMin",
+            "columnName": "snoozeDurationMin",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "maxSnoozeCount",
+            "columnName": "maxSnoozeCount",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "snoozeShrinkStepMin",
+            "columnName": "snoozeShrinkStepMin",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "minSnoozeDurationMin",
+            "columnName": "minSnoozeDurationMin",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "ttsTriggerMode",
+            "columnName": "ttsTriggerMode",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "ttsAnnounceTime",
+            "columnName": "ttsAnnounceTime",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "ttsReadLabel",
+            "columnName": "ttsReadLabel",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "ttsMentionSnoozesLeft",
+            "columnName": "ttsMentionSnoozesLeft",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "ttsCustomNote",
+            "columnName": "ttsCustomNote",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "ttsPitch",
+            "columnName": "ttsPitch",
+            "affinity": "REAL",
+            "notNull": true
+          },
+          {
+            "fieldPath": "ttsSpeechRate",
+            "columnName": "ttsSpeechRate",
+            "affinity": "REAL",
+            "notNull": true
+          },
+          {
+            "fieldPath": "ttsDuckVolumePercent",
+            "columnName": "ttsDuckVolumePercent",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "activeSnoozeCount",
+            "columnName": "activeSnoozeCount",
+            "affinity": "INTEGER",
+            "notNull": true
+          }
+        ],
+        "primaryKey": {
+          "autoGenerate": true,
+          "columnNames": [
+            "id"
+          ]
+        }
+      }
+    ],
+    "setupQueries": [
+      "CREATE TABLE IF NOT EXISTS room_master_table (id INTEGER PRIMARY KEY,identity_hash TEXT)",
+      "INSERT OR REPLACE INTO room_master_table (id,identity_hash) VALUES(42, 'a458071130487589d328666d6c8904d6')"
+    ]
+  }
+}
