@@ -5,7 +5,7 @@ import androidx.room.Database
 import androidx.room.Room
 import androidx.room.RoomDatabase
 
-@Database(entities = [AlarmEntity::class], version = 1, exportSchema = false)
+@Database(entities = [AlarmEntity::class], version = 1, exportSchema = true)
 abstract class AlarmDatabase : RoomDatabase() {
     abstract fun alarmDao(): AlarmDao
 
@@ -21,7 +21,8 @@ abstract class AlarmDatabase : RoomDatabase() {
         private fun buildDb(context: Context): AlarmDatabase {
             val deCtx = context.applicationContext.createDeviceProtectedStorageContext()
             return Room.databaseBuilder(deCtx, AlarmDatabase::class.java, "monoalarm.db")
-                .fallbackToDestructiveMigration(dropAllTables = false)
+                // No destructive fallback: losing alarms on update means missed alarms.
+                // Add a Migration for every future version bump.
                 .build()
         }
     }

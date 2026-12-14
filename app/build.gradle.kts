@@ -58,6 +58,12 @@ kotlin {
     }
 }
 
+ksp {
+    // Export Room schemas so every database version is recorded in git and
+    // migrations can be written and tested against it. Commit app/schemas/.
+    arg("room.schemaLocation", "$projectDir/schemas")
+}
+
 dependencies {
     implementation(libs.androidx.core.ktx)
     implementation(libs.androidx.lifecycle.runtime.ktx)
